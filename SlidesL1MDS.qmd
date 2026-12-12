@@ -364,17 +364,17 @@ p
 
 # Another classical scaling example: dissimilarities between SA cities I
 
-First we load our data from the `DataTidy24STA5069Z` package, installing it if it's not available:
+First we load our data from the `DataTidyRodo` package, installing it if it's not available:
 
 ```{r}
 #| echo: true
 if (!requireNamespace("remotes", quietly = TRUE)) {
   install.packages("remotes")
 }
-if (!requireNamespace("DataTidy24STA5069Z", quietly = TRUE)) {
-  remotes::install_github("MiguelRodo/DataTidy24STA5069Z")
+if (!requireNamespace("DataTidyRodo", quietly = TRUE)) {
+  remotes::install_github("MiguelRodo/DataTidyRodo")
 }
-data("data_tidy_sa_distance", package = "DataTidy24STA5069Z")
+data("data_tidy_sa_distance", package = "DataTidyRodo")
 ```
 
 # Another example of classical scaling from first principles I {.smaller}
@@ -726,7 +726,7 @@ Here is the original dissimilarity matrix:
 
 ```{r}
 #| echo: true
-data("data_tidy_morse", package = "DataTidy24STA5069Z")
+data("data_tidy_morse", package = "DataTidyRodo")
 data_tidy_morse[1:8, 1:8]
 ```
 
@@ -862,7 +862,7 @@ MASS::sammon(
 #| echo: true
 #| results: hide
 set.seed(12394)
-data("data_tidy_sa_distance", package = "DataTidy24STA5069Z")
+data("data_tidy_sa_distance", package = "DataTidyRodo")
 sammon_obj <- MASS::sammon(data_tidy_sa_distance |> as.matrix())
 ```
 

@@ -9,30 +9,28 @@
     ]
   },
   "Packages": {
-    "DataTidy24STA5069Z": {
-      "Package": "DataTidy24STA5069Z",
-      "Version": "0.3.1",
+    "DataTidyRodo": {
+      "Package": "DataTidyRodo",
+      "Version": "0.2.0",
       "Source": "GitHub",
-      "Title": "Tidy data for analysis for STA5069Z course",
+      "Title": "Datasets for Statistical Analysis",
       "Authors@R": "person(\"Miguel\", \"Rodo\", , \"miguel.rodo@uct.ac.za\", role = c(\"aut\", \"cre\"))",
       "Maintainer": "Miguel Rodo <miguel.rodo@uct.ac.za>",
-      "Description": "Tidy data for analysis for STA5069Z course",
-      "License": "{{ License }}",
-      "URL": "https://github.com/MiguelRodo/DataTidy24STA5069Z/#readme",
-      "BugReports": "https://github.com/MiguelRodo/DataTidy24STA5069Z/issues",
+      "Description": "Provides documented datasets for statistics teaching and analysis. Includes regression examples, multivariate measurements and a correlation matrix. A catalogue records the source and version of each dataset.",
+      "License": "file LICENSE",
+      "URL": "https://github.com/MiguelRodo/DataTidyRodo, https://miguelrodo.github.io/DataTidyRodo/",
+      "BugReports": "https://github.com/MiguelRodo/DataTidyRodo/issues",
       "Encoding": "UTF-8",
-      "Roxygen": "list(markdown = TRUE)",
-      "RoxygenNote": "7.3.1",
       "Depends": [
-        "R (>= 2.10)"
+        "R (>= 3.5.0)"
       ],
       "LazyData": "true",
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
-      "RemoteRepo": "DataTidy24STA5069Z",
+      "RemoteRepo": "DataTidyRodo",
       "RemoteUsername": "MiguelRodo",
       "RemoteRef": "HEAD",
-      "RemoteSha": "f4ad03eca2ddb90fb785412da5ffef7fc0905c28",
+      "RemoteSha": "55840852464e319c1335e0114ee483a907c67e9c",
       "NeedsCompilation": "no",
       "Author": "Miguel Rodo [aut, cre]"
     },
