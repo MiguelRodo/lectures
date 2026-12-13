@@ -6,7 +6,7 @@ This repository is for generating lecture material for the course specified by `
 
 For more information, please contact:
 - Miguel J. Rodo:
-  - miguel.rodo@uct.ac.za
+  - miguel.rodo@outlook.com
 
 ## Links
 
