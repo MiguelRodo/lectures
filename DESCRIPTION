@@ -1,6 +1,6 @@
 Package: Lectures
 Title: Lecture content
-Version: 0.1.0-1
+Version: 0.1.1
 Authors@R: person("Miguel", "Rodo", , "miguel.rodo@uct.ac.za", role =
         c("aut", "cre"))
 Maintainer: Miguel Rodo <miguel.rodo@uct.ac.za>
@@ -15,6 +15,6 @@ Depends: R (>= 4.1.0)
 Imports: broom, car, cffr, codemeta, cowplot, dplyr, ggforce, ggplot2,
         ggrepel, kableExtra, knitr, MASS, projr, purrr, quarto,
         remotes, scales, stringr, tibble, tidyr, jpeg, tidyverse,
-        igraph, kohonen, scatterplot3d, dslabs, keras3, reticulate, FNN, vegan, plotly, viridisLite,
-        DataTidy23RodoHonsMult
+        igraph, kohonen, scatterplot3d, dslabs, keras3, reticulate,
+        FNN, vegan, plotly, viridisLite, DataTidy23RodoHonsMult
 Remotes: SATVILab/projr, MiguelRodo/DataTidy23RodoHonsMult@2024
