@@ -1,0 +1,24 @@
+pipelines:
+  pca:
+    steps:
+      - l1/SlidesL1PCA.qmd
+      - l1/PracL1PCA.qmd
+  mds:
+    steps:
+      - l2/SlidesL2MDS.qmd
+      - l2/PracL2MDSQuestions.qmd
+      - l2/PracL2MDSSolutions.qmd
+  isomap:
+    steps:
+      - l3/SlidesL3ISOMAP.qmd
+      - l3/DemL3ISOMAPv2.qmd
+  som:
+    steps:
+      - l4/SlidesL4SOM.qmd
+      - l4/DemL4SOM.qmd
+  autoencoders:
+    steps:
+      - l5/SlidesL5Autoencoders.qmd
+  mnist:
+    steps:
+      - l5/Autoencoder_R_Example_MNIST.qmd

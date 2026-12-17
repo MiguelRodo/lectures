@@ -1,27 +1,30 @@
-directories:
-  raw-data:
-    path: _raw_data
-  raw-reference-git:
-    path: _reference
-    ignore-git: no
-  raw-reference-non-git:
-    path: _reference/non_git
-  raw-content:
-    path: _content
-  docs:
-    path: docs
 build:
-  scripts:
-  - l1/SlidesL1PCA.qmd
-  - l1/PracL1PCA.qmd
-  github:
-    archive-2026-sta5077z:
-      content:
-      - raw-data
-      - raw-reference-non-git
-      - docs
-    latest-2026-sta5077z:
-      content: raw-content
-dev:
-  scripts: l5/SlidesL5Autoencoders.qmd
+  git:
+    push: true
+    tag: "lectures-@branch-@version"
+  dest:
+    teaching:
+      content: [raw-data, docs-pca, docs-mds, docs-isomap, docs-som, docs-autoencoders]
+  steps:
+    - pipeline: pca
+    - pipeline: mds
+    - pipeline: isomap
+    - pipeline: som
+    - pipeline: autoencoders
 
+dev:
+  # Keep previous document renders when switching pipelines.
+  clear-staging: "!^docs(-|$)"
+  steps:
+    - pipeline: pca
+
+profile:
+  projr:
+    always: [directories, pipelines]
+
+remotes:
+  github:
+    teaching:
+      repo: MiguelRodo/lectures
+      tag: "@git-tag"
+      structure: archive

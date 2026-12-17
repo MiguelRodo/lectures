@@ -1,0 +1,32 @@
+directories:
+  cache:
+    path: _tmp
+  raw-data:
+    path: _raw_data
+  raw-reference-git:
+    path: _reference
+    ignore-git: no
+  raw-reference-non-git:
+    path: _reference/non_git
+  raw-content:
+    path: _content
+  docs:
+    path: docs
+  docs-pca:
+    path: docs-pca
+    documents: ["l1/*.qmd"]
+  docs-mds:
+    path: docs-mds
+    documents: ["l2/*.qmd"]
+  docs-isomap:
+    path: docs-isomap
+    documents: ["l3/*.qmd"]
+  docs-som:
+    path: docs-som
+    documents: ["l4/*.qmd"]
+  docs-autoencoders:
+    path: docs-autoencoders
+    documents: ["l5/SlidesL5Autoencoders.qmd"]
+  docs-mnist:
+    path: docs-mnist
+    documents: ["l5/Autoencoder_R_Example_MNIST.qmd"]

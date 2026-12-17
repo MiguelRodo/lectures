@@ -792,7 +792,7 @@ fit_wine_som <- function(xdim, ydim, seed) {
   set.seed(seed)
 
   som(
-    data = wine_scaled,
+    X = wine_scaled,
     grid = somgrid(
       xdim = xdim,
       ydim = ydim,

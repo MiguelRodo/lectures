@@ -15,5 +15,6 @@ Depends: R (>= 4.1.0)
 Imports: broom, car, cffr, codemeta, cowplot, dplyr, ggforce, ggplot2,
         ggrepel, kableExtra, knitr, MASS, projr, purrr, quarto,
         remotes, scales, stringr, tibble, tidyr, jpeg, tidyverse,
-        igraph, kohonen, h2o, scatterplot3d, dslabs, keras
-Remotes: SATVILab/projr
+        igraph, kohonen, scatterplot3d, dslabs, keras3, reticulate, FNN, vegan, plotly, viridisLite,
+        DataTidy23RodoHonsMult
+Remotes: SATVILab/projr, MiguelRodo/DataTidy23RodoHonsMult@2024

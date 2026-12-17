@@ -160,7 +160,7 @@ img_pca <- readRDS(
   projr::projr_path_get(
     "raw-data",
     "pca_image_results.rds",
-    safe = TRUE
+    create = FALSE, staged = FALSE
   )
 )
 
@@ -191,7 +191,7 @@ img_original <- jpeg::readJPEG(
   projr::projr_path_get(
     "raw-data",
     "gyokeres_mask.jpg",
-    safe = TRUE
+    create = FALSE, staged = FALSE
   )
 )
 

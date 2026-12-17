@@ -1,9 +1,9 @@
-
+---
 title: "Autoencoder Tutorial"
 author: "Juwa"
 date: "06/09/2020"
 format:
-  pdf:
+  html:
     embed-resources: true
 ---
 
@@ -50,10 +50,10 @@ if (!dir.exists("_tmp/l5")) {
 
 library(reticulate)
 
-# use_virtualenv(
-#   "r-keras",
-#   required = TRUE
-# )
+course_python <- "/workspaces/sta5077z/.renv-local/r-keras/bin/python"
+if (file.exists(course_python)) {
+  use_python(course_python, required = TRUE)
+}
 
 library(ggplot2)
 library(keras3)
